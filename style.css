@@ -6,7 +6,8 @@
 }
 
 body {
-  color: #111;
+  background-color: 	#f0e5d8;
+  color: 	#000000;
   line-height: 1.6;
 }
 
@@ -25,14 +26,18 @@ body {
 }
 
 .hero span {
-  color: #2563eb;
+  color: #4a3a32;
 }
 
 .btn {
-  margin-top: 30px;
+  width: fit-content;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 30px; 
   display: inline-block;
-  background: #2563eb;
-  color: white;
+  background: #4a3a32;
+  color: #f0e5d8;
   padding: 12px 25px;
   text-decoration: none;
   border-radius: 5px;
@@ -41,7 +46,7 @@ body {
 /* ABOUT */
 /*section background + angle*/
 .about {
-  background: linear-gradient(135deg, #16c7a1, #0bbf9f);
+  background: linear-gradient(135deg, 	#c7b4a1, 	#c7b4a1);
   padding: 120px 0 140px;
   clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
 }
@@ -64,7 +69,7 @@ body {
 }
 /*text content*/
 .about-content {
-  color: #ffffff;
+  color: #4a3a32;
 }
 
 .about-content h2 {
@@ -80,16 +85,41 @@ body {
   opacity: 0.95;
 }
 /*resume button*/
-.about .btn-outline {
+.about .btn-resume {
   display: inline-block;
   margin-top: 20px;
   padding: 10px 24px;
-  border: 2px solid #ffffff;
-  color: #ffffff;
+  border: 2px solid #4a3a32;
+  color: #4a3a32;
   text-decoration: none;
   border-radius: 4px;
   font-weight: 500;
+  transition: all 0.3s ease;
+} 
+.btn-resume:hover {
+  background: #4a3a32;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px #4a3a32;
+  color: #f0e5d8;
+
+
 }
+.btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  background: #4a3a32; /* blue */
+  color: #f0e5d8;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #4a3a32;
+  transform: translateY(-2px);
+}
+
 /*mobile responsiveness*/
 @media (max-width: 900px) {
   .about-container {
@@ -107,7 +137,7 @@ body {
 /* PROJECTS */
 .projects {
   padding: 100px 0;
-  background: #ffffff;   /* change to dark if needed */
+  background: #f0e5d8;  
 }
 
 .section-title {
@@ -139,7 +169,7 @@ body {
 .project-text p {
   font-size: 1rem;
   line-height: 1.6;
-  color: #555;
+  color: #4a3a32;
   max-width: 420px;
 }
 /* buttons*/
@@ -151,15 +181,15 @@ body {
 
 .btn.primary {
   padding: 10px 22px;
-  background: #00c2a8;
-  color: #fff;
+  background: #4a3a32;
+  color: #f0e5d8;
   text-decoration: none;
   border-radius: 4px;
   font-weight: 500;
 }
 
 .btn.link {
-  color: #00c2a8;
+  color: #f0e5d8;
   text-decoration: none;
   font-weight: 500;
 }
